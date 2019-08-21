@@ -4,9 +4,13 @@
 ```javascript
 let roadmap = [
     {
-        name: string,
+        name: {
+            displayName: string,
+            fullName: string,
+        },
         status: int,
         creationDate: date,
+        order: number
         resolution: {
             resolved: boolean,
             resolutionDate: date
