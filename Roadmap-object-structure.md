@@ -1,5 +1,5 @@
-# Object structure
-> This document aims at figuring out our general object structure in order to limit the amount of changes required later.
+# Roadmap object structure
+> This document aims at figuring out how we want to structure our roadmap object in order to limit the amount of changes required later.
 
 ```javascript
 let roadmap = [
