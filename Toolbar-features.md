@@ -14,8 +14,7 @@ This toolbar will be divided into three equal size sections:
 1. Roadmap name and edit option
     1. This will be enriched later on with an option to get to your roadmap dashboard
 1. Fuzzy roadmap tools to interact with  this specific roadmap:
-    1. Access view mode
-    1. Access edit mode
+    1. Add epic
     1. Access report mode
     1. See backlog
 1. Advanced options:
