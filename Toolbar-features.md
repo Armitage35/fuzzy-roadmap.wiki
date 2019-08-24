@@ -19,7 +19,8 @@ This toolbar will be divided into three equal size sections:
     1. Access report mode
     1. See backlog
 1. Advanced options:
-    1. Export roadmap (.png / json)
+    1. Export roadmap (.png / .json)
+    1. Import roadmap (.json)
     1. Delete roadmap
     1. App settings, will open a modal containing (see next section)
 
