@@ -13,7 +13,7 @@ let user =
             darkTheme: Boolean,
             language: String,
             tracking: Boolean,
-            moveToBacklogAfter: Number
+            moveEpicsToBacklogAfter: Number
         }
     }
 ```
