@@ -9,6 +9,8 @@ let user =
         email: String,
         profilePicture: String,
         name: String,
+        createdOn: Date,
+        lastLoginDate: Date,
         preferences: {
             darkTheme: Boolean,
             language: String,
