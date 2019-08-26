@@ -12,7 +12,8 @@ let user =
         preferences: {
             darkTheme: Boolean,
             language: String,
-            tracking: Boolean
+            tracking: Boolean,
+            moveToBacklogAfter: Int
         }
     }
 ```
