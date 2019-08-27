@@ -2,6 +2,7 @@
 
 ## Product features
 
+- [Modal](https://github.com/Armitage35/fuzzy-roadmap/wiki/Modals)
 - [Toolbar](https://github.com/Armitage35/fuzzy-roadmap/wiki/Toolbar-features)
 
 ## Project management
