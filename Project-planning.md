@@ -4,7 +4,7 @@
 ## V1: One lane to gather them all
 This first iteration will enable a user to do the following:
 - CRUD epics
-- Move epics accross 4 possible statuses (in progress, soon, later, done)
+- Move epics across 4 possible statuses (in progress, soon, later, done)
 - Implement a backlog that enables users to find older epics
 - Local save and import
 - PNG export
@@ -19,7 +19,7 @@ This version will *not* enable users to:
 ## V2: Painting and other niceties
 This version will enable users to do the following:
 - Dark theme
-- Enable users to have mmore than 4 vetical and 1 horizontal lane
+- Enable users to have more than 4 vertical and 1 horizontal lane
 - Enable users to customize their roadmaps look and feel
 - Enable users to have more than one roadmap
 - See reports on how their roadmap is moving along
@@ -28,4 +28,4 @@ This version will enable users to do the following:
 This version will enable users to do the following:
 - Authenticating
 - Saving their roadmap in the cloud
-- Publishing roadmap to integrate them in their own tools
+- Publishing roadmap to integrate them into their own tools
