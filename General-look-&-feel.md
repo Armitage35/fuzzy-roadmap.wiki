@@ -2,10 +2,6 @@
 
 > The goal of this document is to maintain a list of visual reference that will be used throughout this application as inspiration
 
-## Toolbar
-
-- ![InVision toolbar](https://i.imgur.com/3QpY47X.png)
-
 ## Epics
 
 - ![Epic hover](https://i.imgur.com/bWtzjNk.png)
@@ -13,3 +9,7 @@
 ## Modal
 
 - ![Our modal inspiration](https://cdn.dribbble.com/users/43426/screenshots/5481292/newcourse-4_4x.png)
+
+## Toolbar
+
+- ![InVision toolbar](https://i.imgur.com/3QpY47X.png)
