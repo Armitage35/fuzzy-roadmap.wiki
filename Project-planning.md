@@ -23,6 +23,7 @@ This version will enable users to do the following:
 - Enable users to customize their roadmaps look and feel
 - Enable users to have more than one roadmap
 - See reports on how their roadmap is moving along
+- French version
 
 ## V3: A server to please them
 This version will enable users to do the following:
