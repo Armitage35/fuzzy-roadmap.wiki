@@ -17,5 +17,5 @@
 ## Other pages
 
 - [Branding](https://github.com/Armitage35/fuzzy-roadmap/wiki/Branding)
-- [Look & feel](https://github.com/Armitage35/fuzzy-roadmap/wiki/General-look-&-feel
+- [Look & feel](https://github.com/Armitage35/fuzzy-roadmap/wiki/General-look-&-feel)
 
