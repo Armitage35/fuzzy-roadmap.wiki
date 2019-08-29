@@ -13,3 +13,7 @@
 
 - [Roadmap object structure](https://github.com/Armitage35/fuzzy-roadmap/wiki/Roadmap-object-structure)
 - [User object structure](https://github.com/Armitage35/fuzzy-roadmap/wiki/User-object-structure)
+
+## Other pages
+
+- [Branding](https://github.com/Armitage35/fuzzy-roadmap/wiki/Branding)
