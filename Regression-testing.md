@@ -18,3 +18,4 @@ On top of the automated testing, the assignee will also be required to test that
 - Epics can be created
 - Epics can be edited
 - Settings can be changed
+- Epics can be deleted
