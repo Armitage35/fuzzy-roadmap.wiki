@@ -1,5 +1,9 @@
 # Welcome to the Fuzzy Roadmap wiki
 
+## Development processes
+
+- [Regression testing](https://github.com/Armitage35/fuzzy-roadmap/wiki/Regression-testing)
+
 ## Product features
 
 - [Modal](https://github.com/Armitage35/fuzzy-roadmap/wiki/Modals)
