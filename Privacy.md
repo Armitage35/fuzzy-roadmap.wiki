@@ -31,3 +31,7 @@ Fuzzy-roadmap uses Segment to load tracking scripts and to track events as well 
 - Google analytics: collects page load but does not get sent user information
   - Data retention: collected data is kept for 12 month
 - Rollbar: collects client-side error. This lets us know when something gets broken. Does not access user details information.
+
+## Hosting
+
+This application is hosted on GitHub and runs on GitHub pages.
