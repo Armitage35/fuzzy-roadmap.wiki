@@ -1,22 +1,28 @@
 [Home](Home)
 
 ## Development processes
+
 - [Regression testing](Regression-testing)
 
-Product features
+## Product features
+
 - [Modal](Modals)
 - [Toolbar](Toolbar-features)
 
-Project management
+## Project management
+
 - [Project planning](Project-planning)
 
-Technical planning
+## Technical planning
+
 - [Roadmap object structure](Roadmap-object-structure)
 - [User object structure](User-object-structure)
 
-User oriented documentation
+## User oriented documentation
+
 - [Privacy](Privacy)
 
-Other pages
+## Other pages
+
 - [Branding](Branding)
 - [Look & feel](General-look-&-feel)
