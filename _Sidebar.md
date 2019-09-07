@@ -1,7 +1,7 @@
 [Home](Home)
 
 Development processes
-	- [Regression testing](Regression-testing)
+- [Regression testing](Regression-testing)
 
 Product features
 - [Modal](Modals)
