@@ -2,24 +2,27 @@
 
 ## Development processes
 
-- [Regression testing](https://github.com/Armitage35/fuzzy-roadmap/wiki/Regression-testing)
+- [Regression testing](Regression-testing)
 
 ## Product features
 
-- [Modal](https://github.com/Armitage35/fuzzy-roadmap/wiki/Modals)
-- [Toolbar](https://github.com/Armitage35/fuzzy-roadmap/wiki/Toolbar-features)
+- [Modal](Modals)
+- [Toolbar](Toolbar-features)
 
 ## Project management
 
-- [Project planning](https://github.com/Armitage35/fuzzy-roadmap/wiki/Project-planning)
+- [Project planning](Project-planning)
 
 ## Technical planning
 
-- [Roadmap object structure](https://github.com/Armitage35/fuzzy-roadmap/wiki/Roadmap-object-structure)
-- [User object structure](https://github.com/Armitage35/fuzzy-roadmap/wiki/User-object-structure)
+- [Roadmap object structure](Roadmap-object-structure)
+- [User object structure](User-object-structure)
+
+## User oriented documentation
+
+- [Privacy](Privacy)
 
 ## Other pages
 
-- [Branding](https://github.com/Armitage35/fuzzy-roadmap/wiki/Branding)
-- [Look & feel](https://github.com/Armitage35/fuzzy-roadmap/wiki/General-look-&-feel)
-
+- [Branding](Branding)
+- [Look & feel](General-look-&-feel)
