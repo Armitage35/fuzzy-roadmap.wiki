@@ -6,6 +6,7 @@
 
 ## Product features
 
+- [Backlog](Backlog)
 - [Modal](Modals)
 - [Toolbar](Toolbar-features)
 

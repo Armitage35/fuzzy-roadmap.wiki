@@ -1,4 +1,4 @@
 [*.md]
-trim_trailing_whitespace = false
+trim_trailing_whitespace = true
 indent_style = spaces
 indent_size = 2
