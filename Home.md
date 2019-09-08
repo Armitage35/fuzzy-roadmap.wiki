@@ -2,27 +2,27 @@
 
 ## Development processes
 
-- [Regression testing](developmentProcesses/Regression-testing)
+- [Regression testing](Regression-testing)
 
 ## Product features
 
-- [Modals](productFeatures/Modals)
-- [Toolbar](productFeatures/Toolbar-features)
+- [Modal](Modals)
+- [Toolbar](Toolbar-features)
 
 ## Project management
 
-- [Project planning](projectManagement/Project-planning)
+- [Project planning](Project-planning)
 
 ## Technical planning
 
-- [Roadmap object structure](technicalPlanning/Roadmap-object-structure)
-- [User object structure](technicalPlanning/User-object-structure)
+- [Roadmap object structure](Roadmap-object-structure)
+- [User object structure](User-object-structure)
 
 ## User oriented documentation
 
-- [Privacy](userOrientedDocumentation/Privacy)
+- [Privacy](Privacy)
 
 ## Other pages
 
-- [Branding](otherPages/Branding)
-- [Look & feel](otherPages/General-look-&-feel)
+- [Branding](Branding)
+- [Look & feel](General-look-&-feel)
