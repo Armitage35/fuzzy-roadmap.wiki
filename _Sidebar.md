@@ -16,6 +16,7 @@
 
 ## Technical planning
 
+- [Component structure](Component-structure)
 - [Roadmap object structure](Roadmap-object-structure)
 - [User object structure](User-object-structure)
 
