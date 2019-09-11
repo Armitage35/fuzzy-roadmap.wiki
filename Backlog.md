@@ -32,6 +32,9 @@ This feature should display the following fields:
 - By resolution date
 - By is displayed or not
 
-## Other pages
+## Design inspirations
 
-Consult [General look & feel](General-look-&-feel) to see design inspirations
+- ![Philipp Kühn](https://cdn.dribbble.com/users/1285286/screenshots/3790311/dribbble.png)
+- ![Paperpillar](https://cdn.dribbble.com/users/33073/screenshots/6816310/artboard_4x.png)
+- ![Contractbook](https://cdn.dribbble.com/users/748600/screenshots/6237331/folders_dribbble_4x.png)
+- ![Yehor Kosinov](https://cdn.dribbble.com/users/1169587/screenshots/6938860/order_list_4x.png)
