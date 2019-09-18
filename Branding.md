@@ -4,6 +4,7 @@
 
 ## Inspirations
 
+- ![Josh Miller](https://i.imgur.com/9JVK57A.png)
 - ![Josh Miller](https://cdn.dribbble.com/users/6013/screenshots/4627436/t.png)
 - ![Kibii](https://cdn.dribbble.com/users/1722719/screenshots/5501716/kibii_logo_design_4x.png)
 
