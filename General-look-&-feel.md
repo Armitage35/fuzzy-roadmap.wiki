@@ -13,3 +13,7 @@
 ## Toolbar
 
 - ![InVision toolbar](https://i.imgur.com/3QpY47X.png)
+
+## Mobile user warning
+
+- ![Alfa bank](https://i.imgur.com/pzaPUq6.png)
